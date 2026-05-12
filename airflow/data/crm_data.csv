@@ -1,0 +1,11 @@
+client_id,customer_name,customer_age,amputation_type,prosthesis_id,prosthesis_type,purchase_date,last_training_date
+bcc616ee-c9c2-4071-95a0-474cd819bee7,prothetic2,35,below_elbow,1002,PROSTHESIS_PREMIUM,2024-05-15,2026-05-10
+bcc616ee-c9c2-4071-95a0-474cd819bee7,prothetic2,42,above_elbow,1002,PROSTHESIS_PREMIUM,2024-06-20,2026-05-12
+bcc616ee-c9c2-4071-95a0-474cd819bee7,prothetic1,28,below_knee,1001,PROSTHESIS_BASIC,2024-07-10,2026-05-08
+bcc616ee-c9c2-4071-95a0-474cd819bee7,prothetic1,51,above_knee,1001,PROSTHESIS_BASIC,2024-08-05,2026-05-15
+bcc616ee-c9c2-4071-95a0-474cd819bee7,prothetic2,39,below_elbow,1002,PROSTHESIS_PREMIUM,2024-09-12,2026-05-11
+bcc616ee-c9c2-4071-95a0-474cd819bee8,prothetic6,45,above_elbow,1003,PROSTHESIS_ADVANCED,2024-10-18,2026-05-09
+bcc616ee-c9c2-4071-95a0-474cd819bee8,prothetic7,33,below_knee,1003,PROSTHESIS_ADVANCED,2024-11-22,2026-05-14
+bcc616ee-c9c2-4071-95a0-474cd819bee8,prothetic8,47,above_knee,1003,PROSTHESIS_ADVANCED,2024-12-05,2026-05-13
+bcc616ee-c9c2-4071-95a0-474cd819bee8,prothetic9,29,below_elbow,1003,PROSTHESIS_ADVANCED,2026-03-10,2026-05-16
+bcc616ee-c9c2-4071-95a0-474cd819bee8,prothetic10,38,above_elbow,1013,PROSTHESIS_ADVANCED,2026-03-15,2026-05-17
