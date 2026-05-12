@@ -1,0 +1,11 @@
+
+    INSERT INTO bionicpro.analytics_dashboard (
+        client_id, prosthesis_id, event_date, event_time,
+        customer_name, customer_age, amputation_type, prosthesis_type,
+        purchase_date, last_training_date, total_movements,
+        avg_response_time, max_response_time, min_response_time,
+        battery_avg_level, signal_quality_avg, actuator_issues,
+        sensor_issues, battery_issues, created_at
+    ) VALUES
+    ('bcc616ee-c9c2-4071-95a0-474cd819bee7', 1001, '2026-05-10', now(), 'prothetic1', 28, 'below_knee', 'PROSTHESIS_BASIC', '2024-07-10', '2026-05-08', 5, 87.60, 95.00, 78.00, 90.00, 0.82, 0, 0, 0, now()), ('bcc616ee-c9c2-4071-95a0-474cd819bee7', 1001, '2026-05-10', now(), 'prothetic1', 51, 'above_knee', 'PROSTHESIS_BASIC', '2024-08-05', '2026-05-15', 5, 87.60, 95.00, 78.00, 90.00, 0.82, 0, 0, 0, now()), ('bcc616ee-c9c2-4071-95a0-474cd819bee7', 1002, '2026-05-10', now(), 'prothetic2', 35, 'below_elbow', 'PROSTHESIS_PREMIUM', '2024-05-15', '2026-05-10', 5, 70.60, 74.00, 67.00, 93.00, 0.91, 0, 0, 0, now()), ('bcc616ee-c9c2-4071-95a0-474cd819bee7', 1002, '2026-05-10', now(), 'prothetic2', 42, 'above_elbow', 'PROSTHESIS_PREMIUM', '2024-06-20', '2026-05-12', 5, 70.60, 74.00, 67.00, 93.00, 0.91, 0, 0, 0, now()), ('bcc616ee-c9c2-4071-95a0-474cd819bee7', 1002, '2026-05-10', now(), 'prothetic2', 39, 'below_elbow', 'PROSTHESIS_PREMIUM', '2024-09-12', '2026-05-11', 5, 70.60, 74.00, 67.00, 93.00, 0.91, 0, 0, 0, now()), ('bcc616ee-c9c2-4071-95a0-474cd819bee8', 1003, '2026-05-10', now(), 'prothetic6', 45, 'above_elbow', 'PROSTHESIS_ADVANCED', '2024-10-18', '2026-05-09', 5, 107.60, 115.00, 98.00, 83.00, 0.68, 0, 3, 0, now()), ('bcc616ee-c9c2-4071-95a0-474cd819bee8', 1003, '2026-05-10', now(), 'prothetic7', 33, 'below_knee', 'PROSTHESIS_ADVANCED', '2024-11-22', '2026-05-14', 5, 107.60, 115.00, 98.00, 83.00, 0.68, 0, 3, 0, now()), ('bcc616ee-c9c2-4071-95a0-474cd819bee8', 1003, '2026-05-10', now(), 'prothetic8', 47, 'above_knee', 'PROSTHESIS_ADVANCED', '2024-12-05', '2026-05-13', 5, 107.60, 115.00, 98.00, 83.00, 0.68, 0, 3, 0, now()), ('bcc616ee-c9c2-4071-95a0-474cd819bee8', 1003, '2026-05-10', now(), 'prothetic9', 29, 'below_elbow', 'PROSTHESIS_ADVANCED', '2026-03-10', '2026-05-16', 5, 107.60, 115.00, 98.00, 83.00, 0.68, 0, 3, 0, now());
+    
